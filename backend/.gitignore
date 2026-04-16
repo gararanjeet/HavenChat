@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory (if using Jest/Mocha)
+coverage/
+
+# Build/Dist (if using TypeScript)
+dist/
+out/
+
+# Env files (very sensitive for backend)
+.env
+.env.test

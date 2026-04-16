@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+
+# Caches and logs
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files (sensitive)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
